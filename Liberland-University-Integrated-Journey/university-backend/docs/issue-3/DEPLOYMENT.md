@@ -1,29 +1,57 @@
-# Deployment status — Issue #3
+# Production deployment — Issue #3
 
-Implementation and local regression testing completed on 13 December 2026.
-Production deployment is pending; no production files have been changed.
+Deployed and verified on **13 December 2026 at 21:01 UTC**.
 
-Desktop Commander initially reported WIN-VVI80VJUMEG offline. After reconnection,
-read-only inspection confirmed:
+- Website: https://universityofliberland.land
+- Deployed source commit: `22be21e86bb690c6d01d1c885fca939a8b3acbdd`
+- Asset update: `20261213-210112-premium-assets-01f3b085`
+- Public verification marker: https://universityofliberland.land/atlas-premium-assets.json
+- IIS site: `UOLedu`; backend task: `LiberlandAtlas-UOLedu`; port: 3100.
+- Existing backend release retained: `20261125-121035-catalogue-93be55d4`.
 
-- IIS site `UOLedu` is started.
-- Active release: `C:\Apps\LiberlandAtlas\releases\20261125-121035-catalogue-93be55d4`.
-- Task `LiberlandAtlas-UOLedu` is running under `AtlasCampusSvc` from that release.
-- Node version is v24.21.0; the remote session is elevated.
-- Public account data is isolated from the older deployment defaults. LaunchPad
-  production operations are disabled, so they will not be re-enabled for this task.
+## Completed checks
 
-The connection subsequently stopped responding, including to a read-only date
-check. No deployment, activation, database change or rollback was attempted.
+All 19 deployment files downloaded from the pinned source commit with matching
+SHA-256 hashes. Windows PowerShell 5.1 parsing and the `-WhatIf` preflight passed.
+The publisher's exact file replacement function was exercised on temporary
+Windows files for replacement, new-file creation and restoration before publishing.
 
-Public HTTPS checks before implementation confirmed HTTP 200 for the homepage,
-35 catalogue entries, and sandbox payment mode with checkout configured and ready.
-The public release marker still identified `20261125-121035-catalogue-93be55d4`.
-These observations do not indicate that Premium V3 assets were deployed.
+The production file backup was verified, then images, CSS and renderer were
+published without restarting the backend. Every one of the 19 public files
+passed SHA-256 verification over HTTPS. The complete 35-course API response and
+public account/payment configuration remained unchanged. Home, account portal,
+checkout and payment-return pages returned HTTP 200.
 
-When the server connection is available, use the reviewed
-`deploy/Publish-PremiumAssets.ps1` with its manifest. Run PowerShell's parser and
-`-WhatIf` preflight on Windows first. The script's actual IIS/filesystem behavior
-has not yet been exercised on the server. Preserve its printed rollback record,
-then independently check the public marker, asset hashes and visual course routes.
-The backup path will be recorded here after a successful publish.
+Independent public HTTPS checks confirmed the update marker, source commit and
+unchanged sandbox payment configuration. A live browser check verified all eight
+programme illustrations load from their expected SVG paths and retain correct
+enrolment destinations, including the descriptive analytics Python mapping.
+The live Excel hero was also visually inspected. The existing logo remains
+byte-for-byte identical to the supplied logo.
+
+The original 13-test suite and desktop/tablet/mobile light/dark browser matrix
+passed before deployment; results and visual previews are in this directory.
+No production accounts were created and no external Stripe charge was submitted.
+IIS bindings, certificates, private environment, account data and backend task
+were retained. LaunchPad's disabled production controls were not enabled.
+
+## Backup and rollback
+
+Verified rollback record:
+
+```text
+C:\Apps\LiberlandAtlas\private\backups\20261213-210112-premium-assets-01f3b085\rollback.json
+```
+
+On the IIS server, from the downloaded reviewed publisher:
+
+```powershell
+& 'C:\Deploy\Atlas-PremiumAssets-64f6115\deploy\Publish-PremiumAssets.ps1' `
+  -Mode Rollback `
+  -RollbackRecord 'C:\Apps\LiberlandAtlas\private\backups\20261213-210112-premium-assets-01f3b085\rollback.json'
+```
+
+Rollback validates the active update marker and backup checksums, restores the
+original public files and removes newly introduced assets. It does not change
+account data or payments. Production rollback was not needed; restoration of
+temporary files was tested on the Windows host.
