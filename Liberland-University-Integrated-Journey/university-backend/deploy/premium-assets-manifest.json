@@ -1,0 +1,102 @@
+{
+  "baseline": [
+    {
+      "path": "public/certificates.js",
+      "text": true,
+      "sha256": "43878701416aa4650587cb0105c04753cb27d4aa0be07bf6744a1c81964a5e92"
+    },
+    {
+      "path": "public/study.css",
+      "text": true,
+      "sha256": "ab901c5b0fdf73b425cafe5f9669c222209387852de332cdb6e859703bcf2c22"
+    },
+    {
+      "path": "public/professional-certificates.js",
+      "text": true,
+      "sha256": "6a91ae7863af5579ef13aa5f0f20f47987d63977c61cf1f98355f7c43438a80c"
+    },
+    {
+      "path": "public/images/cropped-liberland-512x512-1.png",
+      "text": false,
+      "sha256": "bf0d30f606afbc65ecf4f5697a31099fb019f7f9ea8dddd4f8242207c964de46"
+    }
+  ],
+  "files": [
+    {
+      "path": "public/certificates.js",
+      "sha256": "40a6f59946cda48638cb3f490105d40e118a32c6c2dfcce11bac04b672612f0f"
+    },
+    {
+      "path": "public/study.css",
+      "sha256": "305643aa5fbbbba11c10a53fb926302d20e72b9db31dd97893821ba638ec66d5"
+    },
+    {
+      "path": "public/images/cropped-liberland-512x512-1.png",
+      "sha256": "bf0d30f606afbc65ecf4f5697a31099fb019f7f9ea8dddd4f8242207c964de46"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/excel-master.png",
+      "sha256": "96c91f58ddbac997968315347e255384bb86b2510e0916654e2203b2eb60ca15"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/excel-master.svg",
+      "sha256": "f982d5980953ab9ecf0eecc85cc8b3c4bf1757a6144db6bf573b51b1e0557ff5"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/forecasting-master.png",
+      "sha256": "e03973750b1253640bc1ff3413709aa458bd93f367a246aa4cedd89b5c225dc7"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/forecasting-master.svg",
+      "sha256": "556e1da7088d45118cbe0e7a4db6fbd56342336ad51180efb09caedcd456bd49"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/hr-master.png",
+      "sha256": "43d7fc1d08a806cacfe91dd2e13e9d4861a334beeee6cb4ccb6ccbf56d632907"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/hr-master.svg",
+      "sha256": "201e4bf2ac0e05aceaabe1dec0872479ce63e0d83acdca536136a6e92498e072"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/marketing-master.png",
+      "sha256": "1065cf478bd68a23d482c5fd020f84e4afdef3954851ff5845c8e4abaae69ae1"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/marketing-master.svg",
+      "sha256": "d5c3a25c119b1fa8b406539cb0768af4b88fd5624cc2129f117b286efee3f56e"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/power-bi-master.png",
+      "sha256": "4089cd4f85b441c9b87e9bcf608f6d50e7ebe0a37a5246024ebd75f31832a281"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/power-bi-master.svg",
+      "sha256": "2d25aa3866579069ff2b32298c39632be9704f56e2477ac85fd288a9d7d6854d"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/python-master.png",
+      "sha256": "8f28218bf2a792930fc5bd3b13bf7564e7f5cc02db441404c59470cab9bc8467"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/python-master.svg",
+      "sha256": "5feca385d0254064f0b6c19f5454882ababa4d10e1948fae6f1dfc9807661a3f"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/social-master.png",
+      "sha256": "3de7237671f4c1bb930b2ac2c586ae253c08507d1913f574c431fcbfa0c44dfe"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/social-master.svg",
+      "sha256": "8ff51c3e1535ad7c4f4318bc9fe181609b51456a1dae55a3156c57858b8470d2"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/tableau-master.png",
+      "sha256": "82249e2150bc91b603c1b5ea8500cfe2b168615ca3e29e3f99957d71a8732397"
+    },
+    {
+      "path": "public/images/atlas-premium-v3/tableau-master.svg",
+      "sha256": "abcae359e39526dbb62e18052c35d63c3d42ef5f04f34cb1b0ae9d116b90b4a7"
+    }
+  ]
+}
