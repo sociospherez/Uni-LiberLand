@@ -214,3 +214,10 @@ body:has(.award-sheet) .cert-shell > :not(.award-sheet) { display: none !importa
 .award-bottom { grid-template-columns: 1fr 150px 1fr; }
 .award-bottom .award-seal { display: flex; }
 }
+
+/* Atlas Premium V3 supplied course illustrations. Existing route styles retained. */
+.cert-artwork { margin: 0; min-width: 0; background: #f7f6f2; }
+.cert-artwork picture { display: block; }
+.cert-artwork img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+.cert-artwork figcaption { margin: 0; padding: 8px 16px; font: 12px / 1.5 var(--font-body); color: #666a6e; border-bottom: 1px solid #e3dfd5; }
+.cert-artwork--hero { margin-bottom: 24px; }

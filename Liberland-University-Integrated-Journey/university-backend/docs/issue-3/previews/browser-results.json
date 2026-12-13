@@ -1,0 +1,109 @@
+{
+  "origin": "http://127.0.0.1:39025",
+  "checks": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 1440,
+      "javascriptErrors": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 1440,
+      "javascriptErrors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 445,
+      "javascriptErrors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 445,
+      "javascriptErrors": []
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 768,
+      "javascriptErrors": []
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 768,
+      "javascriptErrors": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 375,
+      "javascriptErrors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "cards": 35,
+      "illustrations": 8,
+      "courseDetails": 8,
+      "enrolment": "passed",
+      "enquiries": "passed",
+      "newOverflow": "none",
+      "baselineDocumentWidth": 375,
+      "javascriptErrors": []
+    }
+  ],
+  "screenshots": [
+    "catalogue-light-desktop.png",
+    "excel-light-desktop.png",
+    "catalogue-dark-desktop.png",
+    "excel-dark-desktop.png",
+    "excel-light-mobile.png",
+    "excel-dark-mobile.png"
+  ]
+}
