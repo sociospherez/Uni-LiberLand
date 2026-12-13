@@ -41,7 +41,13 @@ function Replace-File([string] $From, [string] $To) {
     $temp = $To + '.atlas-' + [guid]::NewGuid().ToString('N')
     Copy-Item -LiteralPath $From -Destination $temp
     try {
-        if (Test-Path -LiteralPath $To) { [IO.File]::Replace($temp, $To, $null) }
+        if (Test-Path -LiteralPath $To) {
+            # Windows PowerShell 5.1 coerces a null string argument to an empty
+            # path. Supply a real temporary backup path to File.Replace instead.
+            $previous = $To + '.atlas-previous-' + [guid]::NewGuid().ToString('N')
+            [IO.File]::Replace($temp, $To, $previous)
+            Remove-Item -LiteralPath $previous -Force
+        }
         else { [IO.File]::Move($temp, $To) }
     } finally { if (Test-Path -LiteralPath $temp) { Remove-Item -LiteralPath $temp -Force } }
 }
